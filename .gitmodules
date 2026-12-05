@@ -6,3 +6,7 @@
 	path = layers
 	url = https://github.com/mr-neptune/layers.git
 	branch = main
+[submodule "arena"]
+	path = arena
+	url = https://github.com/mr-neptune/ricochet-arena.git
+	branch = main

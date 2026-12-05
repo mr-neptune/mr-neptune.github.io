@@ -8,6 +8,8 @@ Personal website of Wayne Wen, live at https://wayne-wen.dev.
 
 - `lab/`: [Noise to Music](https://github.com/mr-neptune/noise-to-music) as a git submodule, served at `/lab/`. Each `wrangler deploy` or `wrangler dev` copies its `web/` folder to `public/lab/` (gitignored) during the build step.
 
+- `arena/`: [Ricochet Arena](https://github.com/mr-neptune/ricochet-arena) as a git submodule, served at `/arena/`. Its `web/` folder (viewer plus tournament replays) is copied to `public/arena/` the same way.
+
 - `layers/`: [Layers](https://github.com/mr-neptune/layers) as a git submodule. Its page is copied to `public/layers/` the same way. Song processing runs on Wayne's home server, behind a Cloudflare Tunnel:
   - The Worker forwards `/layers/demo*` (public, cached at the edge) and `/layers/api/*` to `LAYERS_ORIGIN`, adding the `LAYERS_KEY` secret.
   - `/layers/api/*` is guarded by a Cloudflare Access app (owner only), and the Worker verifies the Access token as well (`ACCESS_TEAM_DOMAIN`, `LAYERS_ACCESS_AUD`).

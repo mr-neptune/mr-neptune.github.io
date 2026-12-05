@@ -13,7 +13,7 @@
   // Copy its web/ folder to /lab/ before every deploy or dev run.
   // Layers lives in the layers submodule (github.com/mr-neptune/layers); its page goes to /layers/.
   "build": {
-    "command": "test -f lab/web/index.html || git submodule update --init lab; test -f layers/web/index.html || git submodule update --init layers; rm -rf public/lab public/layers && cp -R lab/web public/lab && cp -R layers/web public/layers",
+    "command": "test -f lab/web/index.html || git submodule update --init lab; test -f layers/web/index.html || git submodule update --init layers; test -f arena/web/index.html || git submodule update --init arena; rm -rf public/lab public/layers public/arena && cp -R lab/web public/lab && cp -R layers/web public/layers && cp -R arena/web public/arena",
     "watch_dir": ["lab/web", "layers/web"]
   },
   "assets": {
